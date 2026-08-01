@@ -1,0 +1,15 @@
+{
+    "id": "hyteDashboard",
+    "name": "HYTE Dashboard",
+    "description": "Panel vertical para la pantalla del gabinete: reloj, clima, musica con caratula y uso de recursos",
+    "version": "1.0.0",
+    "author": "lainpc",
+    "type": "desktop",
+    "capabilities": ["desktop-widget", "clock", "weather", "media", "system"],
+    "component": "./HyteDashboard.qml",
+    "icon": "dashboard",
+    "requires_dms": ">=1.2.0",
+    "permissions": [
+        "settings_read"
+    ]
+}
